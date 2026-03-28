@@ -1,0 +1,8 @@
+## Interface: 120001
+## Title: MetaReminder - ZIEH DEINE META!
+## Notes: Erinnert den DH penetrant daran, Metamorphosis zu benutzen. Besonders bei Midnight.
+## Author: Claude
+## Version: 1.4
+## DefaultState: enabled
+
+MetaReminder.lua
